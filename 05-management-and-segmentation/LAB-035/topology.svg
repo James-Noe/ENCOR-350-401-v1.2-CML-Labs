@@ -1,42 +1,102 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 822 168" width="822" height="168" role="img">
-<title>LAB-035 topology</title>
-<rect width="822" height="168" fill="#ffffff"/>
-<g stroke="#475569" stroke-width="1.6" stroke-linecap="round" fill="none">
-<path d="M180.0,39.0H188.4"/>
-<path d="M188.4,39.0H196.8"/>
-<path d="M196.8,39.0H205.2"/>
-<path d="M205.2,39.0H213.6"/>
-<path d="M213.6,39.0H222.0"/>
-<path d="M222.0,39.0H230.4"/>
-<path d="M230.4,39.0H238.8"/>
-<path d="M238.8,39.0H247.2"/>
-<path d="M247.2,39.0H255.6"/>
-<path d="M255.6,39.0H264.0"/>
-<path d="M83.4,66.0V84.0"/>
-<path d="M511.8,66.0V84.0"/>
-<path d="M83.4,84.0V102.0"/>
-<path d="M465.6,102.0L457.2,120.0"/>
-<path d="M583.2,102.0L591.6,120.0"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 959 724" width="959" height="724" role="img">
+<title>LAB-035 — Telemetry and Time</title>
+<defs>
+  <filter id="card-shadow" x="-6%" y="-6%" width="112%" height="118%">
+    <feDropShadow dx="0" dy="1.5" stdDeviation="2" flood-color="#0f172a" flood-opacity="0.08"/>
+  </filter>
+</defs>
+<rect width="959" height="724" rx="10" fill="#ffffff" stroke="#e2e8f0" stroke-width="1.5"/>
+<rect x="0.75" y="0.75" width="957.3" height="46" rx="9" fill="#f8fafc"/>
+<line x1="0" y1="47" x2="959" y2="47" stroke="#e2e8f0" stroke-width="1"/>
+<text x="20" y="29" font-family="Inter, Segoe UI, system-ui, sans-serif" font-size="15" font-weight="700" fill="#0f172a">LAB-035 — Telemetry and Time</text>
+<text x="939" y="29" text-anchor="end" font-family="Inter, Segoe UI, system-ui, sans-serif" font-size="11.5" fill="#64748b">6 nodes · 5 physical links · Syslog + SNMPv3 + Authenticated NTP (Stratum 3)</text>
+<g id="zones">
+<rect x="44.0" y="94.0" width="248.1" height="367.5" rx="10" fill="#eff6ff" fill-opacity="0.72" stroke="#93c5fd" stroke-width="1.3"/>
+<text x="56.0" y="113.0" font-family="Inter, Segoe UI, system-ui, sans-serif" font-size="11.5" font-weight="700" fill="#1d4ed8">Branch Site</text>
+<text x="136.8" y="113.0" font-family="DejaVu Sans Mono, Menlo, Consolas, monospace" font-size="10.2" fill="#475569">VLAN 10 · 10.0.10.0/24</text>
+<rect x="351.0" y="92.0" width="563.8" height="520.0" rx="10" fill="#fffbeb" fill-opacity="0.72" stroke="#fcd34d" stroke-width="1.3"/>
+<text x="363.0" y="111.0" font-family="Inter, Segoe UI, system-ui, sans-serif" font-size="11.5" font-weight="700" fill="#b45309">Veridian Data Centre</text>
+<text x="501.8" y="111.0" font-family="DejaVu Sans Mono, Menlo, Consolas, monospace" font-size="10.2" fill="#475569">Telemetry &amp; Time · 10.50.50.0/24</text>
 </g>
-<g font-family="DejaVu Sans Mono, Menlo, Consolas, monospace" font-size="13.5" fill="#0f172a">
-<text x="37.2" y="25.5" textLength="16.8" lengthAdjust="spacingAndGlyphs" xml:space="preserve" font-weight="bold">R1</text>
-<text x="54.0" y="25.5" textLength="142.8" lengthAdjust="spacingAndGlyphs" xml:space="preserve"> (Lo0 10.255.0.1)</text>
-<text x="37.2" y="43.5" textLength="134.4" lengthAdjust="spacingAndGlyphs" xml:space="preserve">e0/0 10.0.1.1/31</text>
-<text x="272.4" y="43.5" textLength="134.4" lengthAdjust="spacingAndGlyphs" xml:space="preserve">e0/0 10.0.1.0/31</text>
-<text x="423.6" y="43.5" textLength="58.8" lengthAdjust="spacingAndGlyphs" xml:space="preserve" font-weight="bold">DC-RTR1</text>
-<text x="482.4" y="43.5" textLength="151.2" lengthAdjust="spacingAndGlyphs" xml:space="preserve"> (Lo0 10.255.50.1)</text>
-<text x="37.2" y="61.5" textLength="142.8" lengthAdjust="spacingAndGlyphs" xml:space="preserve">e0/1 10.0.10.1/24</text>
-<text x="432.0" y="61.5" textLength="151.2" lengthAdjust="spacingAndGlyphs" xml:space="preserve">e0/1 10.50.50.1/24</text>
-<text x="37.2" y="97.5" textLength="33.6" lengthAdjust="spacingAndGlyphs" xml:space="preserve">e0/0</text>
-<text x="96.0" y="97.5" textLength="58.8" lengthAdjust="spacingAndGlyphs" xml:space="preserve">VLAN 10</text>
-<text x="465.6" y="97.5" textLength="42.0" lengthAdjust="spacingAndGlyphs" xml:space="preserve" font-weight="bold">DC-SW</text>
-<text x="507.6" y="97.5" textLength="100.8" lengthAdjust="spacingAndGlyphs" xml:space="preserve"> (unmanaged)</text>
-<text x="62.4" y="115.5" textLength="25.2" lengthAdjust="spacingAndGlyphs" xml:space="preserve" font-weight="bold">SW1</text>
-<text x="87.6" y="115.5" textLength="126.0" lengthAdjust="spacingAndGlyphs" xml:space="preserve"> (10.0.10.2/24)</text>
-<text x="322.8" y="133.5" textLength="84.0" lengthAdjust="spacingAndGlyphs" xml:space="preserve" font-weight="bold">DC-SYSLOG1</text>
-<text x="406.8" y="133.5" textLength="100.8" lengthAdjust="spacingAndGlyphs" xml:space="preserve"> 10.50.50.51</text>
-<text x="549.6" y="133.5" textLength="58.8" lengthAdjust="spacingAndGlyphs" xml:space="preserve" font-weight="bold">DC-NMS1</text>
-<text x="608.4" y="133.5" textLength="100.8" lengthAdjust="spacingAndGlyphs" xml:space="preserve"> 10.50.50.60</text>
-<text x="322.8" y="151.5" textLength="75.6" lengthAdjust="spacingAndGlyphs" xml:space="preserve">(UDP 514)</text>
-<text x="549.6" y="151.5" textLength="260.4" lengthAdjust="spacingAndGlyphs" xml:space="preserve">(net-tools, snmp tools, tshark)</text>
+<g id="links">
+<path d="M239.0,181.5 Q395.5,181.5 509.8,181.5" stroke="#334155" stroke-width="2.0" fill="none"/>
+<path d="M623.0,225.0 Q623.0,272.2 623.0,326.8" stroke="#d97706" stroke-width="1.8" fill="none"/>
+<path d="M589.3,399.2 Q538.5,453.8 494.5,501.0" stroke="#d97706" stroke-width="1.8" fill="none"/>
+<path d="M656.8,399.2 Q707.5,453.8 751.5,501.0" stroke="#d97706" stroke-width="1.8" fill="none"/>
+<path d="M168.0,225.0 Q168.0,288.8 168.0,352.5" stroke="#64748b" stroke-width="1.6" fill="none"/>
+</g>
+<g id="overlays">
+</g>
+<g id="nodes">
+<rect x="97.0" y="138.0" width="142.0" height="87.0" rx="8" fill="#ffffff" stroke="#93c5fd" stroke-width="1.6" filter="url(#card-shadow)"/>
+<path d="M105.0,138.8 H231.0 Q238.2,138.8 238.2,146.0 V178.0 H97.8 V146.0 Q97.8,138.8 105.0,138.8 Z" fill="#eff6ff"/>
+<line x1="98.0" y1="178.0" x2="238.0" y2="178.0" stroke="#93c5fd" stroke-width="0.9"/>
+<g transform="translate(115.0,158.0)"><circle r="9.5" fill="#2563eb" /><g stroke="#ffffff" stroke-width="1.5" stroke-linecap="round" fill="none"><path d="M-5.5,0 H5.5 M0,-5.5 V5.5"/><path d="M3,-2.5 L5.5,0 L3,2.5 M-3,-2.5 L-5.5,0 L-3,2.5"/><path d="M-2.5,-3 L0,-5.5 L2.5,-3 M-2.5,3 L0,5.5 L2.5,3"/></g></g>
+<text x="131.0" y="156.0" font-family="Inter, Segoe UI, system-ui, sans-serif" font-size="12.5" font-weight="700" fill="#0f172a">R1</text><text x="131.0" y="170.0" font-family="Inter, Segoe UI, system-ui, sans-serif" font-size="10" font-weight="600" fill="#2563eb">Branch Router</text>
+<text x="107.0" y="193.0" font-family="DejaVu Sans Mono, Menlo, Consolas, monospace" font-size="10.2" fill="#334155">Lo0 10.255.0.1/32</text>
+<text x="107.0" y="207.5" font-family="DejaVu Sans Mono, Menlo, Consolas, monospace" font-size="10.2" fill="#334155">e0/1 10.0.10.1/24</text>
+<rect x="509.8" y="138.0" width="226.4" height="87.0" rx="8" fill="#ffffff" stroke="#93c5fd" stroke-width="1.6" filter="url(#card-shadow)"/>
+<path d="M517.8,138.8 H728.2 Q735.4,138.8 735.4,146.0 V178.0 H510.6 V146.0 Q510.6,138.8 517.8,138.8 Z" fill="#eff6ff"/>
+<line x1="510.8" y1="178.0" x2="735.2" y2="178.0" stroke="#93c5fd" stroke-width="0.9"/>
+<g transform="translate(527.8,158.0)"><circle r="9.5" fill="#2563eb" /><g stroke="#ffffff" stroke-width="1.5" stroke-linecap="round" fill="none"><path d="M-5.5,0 H5.5 M0,-5.5 V5.5"/><path d="M3,-2.5 L5.5,0 L3,2.5 M-3,-2.5 L-5.5,0 L-3,2.5"/><path d="M-2.5,-3 L0,-5.5 L2.5,-3 M-2.5,3 L0,5.5 L2.5,3"/></g></g>
+<text x="543.8" y="156.0" font-family="Inter, Segoe UI, system-ui, sans-serif" font-size="12.5" font-weight="700" fill="#0f172a">DC-RTR1</text><text x="543.8" y="170.0" font-family="Inter, Segoe UI, system-ui, sans-serif" font-size="10" font-weight="600" fill="#2563eb">DC Router · NTP Master (Stratum 3)</text>
+<text x="519.8" y="193.0" font-family="DejaVu Sans Mono, Menlo, Consolas, monospace" font-size="10.2" fill="#334155">Lo0 10.255.50.1/32</text>
+<text x="519.8" y="207.5" font-family="DejaVu Sans Mono, Menlo, Consolas, monospace" font-size="10.2" fill="#334155">NTP auth hmac-sha2-256 (key 1)</text>
+<rect x="552.0" y="326.8" width="142.0" height="72.5" rx="8" fill="#ffffff" stroke="#94a3b8" stroke-width="1.6" filter="url(#card-shadow)"/>
+<path d="M560.0,327.6 H686.0 Q693.2,327.6 693.2,334.8 V366.8 H552.8 V334.8 Q552.8,327.6 560.0,327.6 Z" fill="#f1f5f9"/>
+<line x1="553.0" y1="366.8" x2="693.0" y2="366.8" stroke="#94a3b8" stroke-width="0.9"/>
+<g transform="translate(570.0,346.8)"><rect x="-10" y="-6.5" width="20" height="13" rx="2.5" fill="#475569"/><g fill="#ffffff"><rect x="-7" y="-2" width="3" height="4" rx="0.5"/><rect x="-1.5" y="-2" width="3" height="4" rx="0.5"/><rect x="4" y="-2" width="3" height="4" rx="0.5"/></g></g>
+<text x="586.0" y="344.8" font-family="Inter, Segoe UI, system-ui, sans-serif" font-size="12.5" font-weight="700" fill="#0f172a">DC-SW</text><text x="586.0" y="358.8" font-family="Inter, Segoe UI, system-ui, sans-serif" font-size="10" font-weight="600" fill="#475569">DC MGMT Switch</text>
+<text x="562.0" y="381.8" font-family="DejaVu Sans Mono, Menlo, Consolas, monospace" font-size="10.2" fill="#334155">10.50.50.0/24</text>
+<rect x="383.0" y="501.0" width="142.0" height="87.0" rx="8" fill="#ffffff" stroke="#fcd34d" stroke-width="1.6" filter="url(#card-shadow)"/>
+<path d="M391.0,501.8 H517.0 Q524.2,501.8 524.2,509.0 V541.0 H383.8 V509.0 Q383.8,501.8 391.0,501.8 Z" fill="#fffbeb"/>
+<line x1="384.0" y1="541.0" x2="524.0" y2="541.0" stroke="#fcd34d" stroke-width="0.9"/>
+<g transform="translate(401.0,521.0)"><rect x="-9" y="-9" width="18" height="7.5" rx="2" fill="#d97706"/><rect x="-9" y="1" width="18" height="7.5" rx="2" fill="#d97706"/><circle cx="5" cy="-5.2" r="1.3" fill="#ffffff"/><circle cx="5" cy="4.8" r="1.3" fill="#ffffff"/><path d="M-6,-5.2 H1 M-6,4.8 H1" stroke="#ffffff" stroke-width="1.4" stroke-linecap="round"/></g>
+<text x="417.0" y="519.0" font-family="Inter, Segoe UI, system-ui, sans-serif" font-size="12.5" font-weight="700" fill="#0f172a">DC-SYSLOG1</text><text x="417.0" y="533.0" font-family="Inter, Segoe UI, system-ui, sans-serif" font-size="10" font-weight="600" fill="#d97706">Syslog Collector</text>
+<text x="393.0" y="556.0" font-family="DejaVu Sans Mono, Menlo, Consolas, monospace" font-size="10.2" fill="#334155">10.50.50.51/24</text>
+<text x="393.0" y="570.5" font-family="DejaVu Sans Mono, Menlo, Consolas, monospace" font-size="10.2" fill="#334155">UDP 514</text>
+<rect x="701.2" y="501.0" width="181.6" height="87.0" rx="8" fill="#ffffff" stroke="#fcd34d" stroke-width="1.6" filter="url(#card-shadow)"/>
+<path d="M709.2,501.8 H874.8 Q882.0,501.8 882.0,509.0 V541.0 H702.0 V509.0 Q702.0,501.8 709.2,501.8 Z" fill="#fffbeb"/>
+<line x1="702.2" y1="541.0" x2="881.8" y2="541.0" stroke="#fcd34d" stroke-width="0.9"/>
+<g transform="translate(719.2,521.0)"><rect x="-9" y="-9" width="18" height="7.5" rx="2" fill="#d97706"/><rect x="-9" y="1" width="18" height="7.5" rx="2" fill="#d97706"/><circle cx="5" cy="-5.2" r="1.3" fill="#ffffff"/><circle cx="5" cy="4.8" r="1.3" fill="#ffffff"/><path d="M-6,-5.2 H1 M-6,4.8 H1" stroke="#ffffff" stroke-width="1.4" stroke-linecap="round"/></g>
+<text x="735.2" y="519.0" font-family="Inter, Segoe UI, system-ui, sans-serif" font-size="12.5" font-weight="700" fill="#0f172a">DC-NMS1</text><text x="735.2" y="533.0" font-family="Inter, Segoe UI, system-ui, sans-serif" font-size="10" font-weight="600" fill="#d97706">NMS Poller &amp; Trap Receiver</text>
+<text x="711.2" y="556.0" font-family="DejaVu Sans Mono, Menlo, Consolas, monospace" font-size="10.2" fill="#334155">10.50.50.60/24</text>
+<text x="711.2" y="570.5" font-family="DejaVu Sans Mono, Menlo, Consolas, monospace" font-size="10.2" fill="#334155">SNMPv3 / tshark</text>
+<rect x="94.0" y="352.5" width="148.0" height="87.0" rx="8" fill="#ffffff" stroke="#6ee7b7" stroke-width="1.6" filter="url(#card-shadow)"/>
+<path d="M102.0,353.3 H234.0 Q241.2,353.3 241.2,360.5 V392.5 H94.8 V360.5 Q94.8,353.3 102.0,353.3 Z" fill="#ecfdf5"/>
+<line x1="95.0" y1="392.5" x2="241.0" y2="392.5" stroke="#6ee7b7" stroke-width="0.9"/>
+<g transform="translate(112.0,372.5)"><rect x="-10" y="-8.5" width="20" height="17" rx="3" fill="#059669"/><g stroke="#ffffff" stroke-width="1.5" stroke-linecap="round" fill="none"><path d="M-6,-3 H6 M3.5,-5.5 L6,-3 L3.5,-0.5"/><path d="M6,3 H-6 M-3.5,0.5 L-6,3 L-3.5,5.5"/></g></g>
+<text x="128.0" y="370.5" font-family="Inter, Segoe UI, system-ui, sans-serif" font-size="12.5" font-weight="700" fill="#0f172a">SW1</text><text x="128.0" y="384.5" font-family="Inter, Segoe UI, system-ui, sans-serif" font-size="10" font-weight="600" fill="#059669">Branch Access Switch</text>
+<text x="104.0" y="407.5" font-family="DejaVu Sans Mono, Menlo, Consolas, monospace" font-size="10.2" fill="#334155">Vlan10 10.0.10.2/24</text>
+<text x="104.0" y="422.0" font-family="DejaVu Sans Mono, Menlo, Consolas, monospace" font-size="10.2" fill="#334155">gw 10.0.10.1</text>
+</g>
+<g id="edge-labels">
+<rect x="251.4" y="174.3" width="47.9" height="14.5" rx="3" fill="#ffffff" fill-opacity="0.95" stroke="#cbd5e1" stroke-width="0.8"/><text x="275.4" y="184.7" text-anchor="middle" font-family="DejaVu Sans Mono, Menlo, Consolas, monospace" font-size="9.2" fill="#1e293b">e0/0 .1</text>
+<rect x="458.3" y="174.2" width="47.9" height="14.5" rx="3" fill="#ffffff" fill-opacity="0.95" stroke="#cbd5e1" stroke-width="0.8"/><text x="482.3" y="184.7" text-anchor="middle" font-family="DejaVu Sans Mono, Menlo, Consolas, monospace" font-size="9.2" fill="#1e293b">e0/0 .0</text>
+<rect x="329.0" y="138.5" width="111.9" height="30.0" rx="5" fill="#ffffff" fill-opacity="0.96" stroke="#94a3b8" stroke-width="1"/>
+<text x="385.0" y="151.0" text-anchor="middle" font-family="DejaVu Sans Mono, Menlo, Consolas, monospace" font-size="10" font-weight="600" fill="#0f172a">10.0.1.0/31</text><text x="385.0" y="164.0" text-anchor="middle" font-family="Inter, Segoe UI, system-ui, sans-serif" font-size="9.2" fill="#475569">NTP / Syslog / SNMP</text>
+<rect x="599.1" y="231.8" width="47.9" height="14.5" rx="3" fill="#ffffff" fill-opacity="0.95" stroke="#cbd5e1" stroke-width="0.8"/><text x="623.0" y="242.3" text-anchor="middle" font-family="DejaVu Sans Mono, Menlo, Consolas, monospace" font-size="9.2" fill="#1e293b">e0/1 .1</text>
+<rect x="477.3" y="483.5" width="53.6" height="14.5" rx="3" fill="#ffffff" fill-opacity="0.95" stroke="#cbd5e1" stroke-width="0.8"/><text x="504.1" y="493.9" text-anchor="middle" font-family="DejaVu Sans Mono, Menlo, Consolas, monospace" font-size="9.2" fill="#1e293b">eth0 .51</text>
+<rect x="715.1" y="483.5" width="53.6" height="14.5" rx="3" fill="#ffffff" fill-opacity="0.95" stroke="#cbd5e1" stroke-width="0.8"/><text x="742.0" y="493.9" text-anchor="middle" font-family="DejaVu Sans Mono, Menlo, Consolas, monospace" font-size="9.2" fill="#1e293b">eth0 .60</text>
+<rect x="144.1" y="232.7" width="47.9" height="14.5" rx="3" fill="#ffffff" fill-opacity="0.95" stroke="#cbd5e1" stroke-width="0.8"/><text x="168.0" y="243.2" text-anchor="middle" font-family="DejaVu Sans Mono, Menlo, Consolas, monospace" font-size="9.2" fill="#1e293b">e0/1 .1</text>
+<rect x="152.6" y="330.2" width="30.8" height="14.5" rx="3" fill="#ffffff" fill-opacity="0.95" stroke="#cbd5e1" stroke-width="0.8"/><text x="168.0" y="340.7" text-anchor="middle" font-family="DejaVu Sans Mono, Menlo, Consolas, monospace" font-size="9.2" fill="#1e293b">e0/0</text>
+<rect x="74.1" y="273.8" width="75.8" height="30.0" rx="5" fill="#ffffff" fill-opacity="0.96" stroke="#94a3b8" stroke-width="1"/>
+<text x="112.0" y="286.2" text-anchor="middle" font-family="DejaVu Sans Mono, Menlo, Consolas, monospace" font-size="10" font-weight="600" fill="#0f172a">VLAN 10</text><text x="112.0" y="299.2" text-anchor="middle" font-family="Inter, Segoe UI, system-ui, sans-serif" font-size="9.2" fill="#475569">10.0.10.0/24</text>
+</g>
+<line x1="0" y1="652" x2="959" y2="652" stroke="#e2e8f0" stroke-width="1"/>
+<g id="legend" font-family="Inter, Segoe UI, system-ui, sans-serif" font-size="10.5" fill="#475569">
+<g transform="translate(28.0,674.0)"><circle r="9.5" fill="#2563eb" /><g stroke="#ffffff" stroke-width="1.5" stroke-linecap="round" fill="none"><path d="M-5.5,0 H5.5 M0,-5.5 V5.5"/><path d="M3,-2.5 L5.5,0 L3,2.5 M-3,-2.5 L-5.5,0 L-3,2.5"/><path d="M-2.5,-3 L0,-5.5 L2.5,-3 M-2.5,3 L0,5.5 L2.5,3"/></g></g>
+<text x="42.0" y="677.5">Router (iol-xe)</text>
+<g transform="translate(158.2,674.0)"><rect x="-10" y="-8.5" width="20" height="17" rx="3" fill="#059669"/><g stroke="#ffffff" stroke-width="1.5" stroke-linecap="round" fill="none"><path d="M-6,-3 H6 M3.5,-5.5 L6,-3 L3.5,-0.5"/><path d="M6,3 H-6 M-3.5,0.5 L-6,3 L-3.5,5.5"/></g></g>
+<text x="172.2" y="677.5">Switch (ioll2-xe)</text>
+<g transform="translate(300.2,674.0)"><rect x="-10" y="-6.5" width="20" height="13" rx="2.5" fill="#475569"/><g fill="#ffffff"><rect x="-7" y="-2" width="3" height="4" rx="0.5"/><rect x="-1.5" y="-2" width="3" height="4" rx="0.5"/><rect x="4" y="-2" width="3" height="4" rx="0.5"/></g></g>
+<text x="314.2" y="677.5">Unmanaged switch</text>
+<g transform="translate(436.2,674.0)"><rect x="-9" y="-9" width="18" height="7.5" rx="2" fill="#d97706"/><rect x="-9" y="1" width="18" height="7.5" rx="2" fill="#d97706"/><circle cx="5" cy="-5.2" r="1.3" fill="#ffffff"/><circle cx="5" cy="4.8" r="1.3" fill="#ffffff"/><path d="M-6,-5.2 H1 M-6,4.8 H1" stroke="#ffffff" stroke-width="1.4" stroke-linecap="round"/></g>
+<text x="450.2" y="677.5">Service (Syslog)</text>
+<g transform="translate(572.3,674.0)"><rect x="-9" y="-9" width="18" height="7.5" rx="2" fill="#d97706"/><rect x="-9" y="1" width="18" height="7.5" rx="2" fill="#d97706"/><circle cx="5" cy="-5.2" r="1.3" fill="#ffffff"/><circle cx="5" cy="4.8" r="1.3" fill="#ffffff"/><path d="M-6,-5.2 H1 M-6,4.8 H1" stroke="#ffffff" stroke-width="1.4" stroke-linecap="round"/></g>
+<text x="586.3" y="677.5">Service (NMS)</text>
+<line x1="682.8" y1="674.0" x2="702.8" y2="674.0" stroke="#334155" stroke-width="2.0"/>
+<text x="708.8" y="677.5">Routed / L3 link</text>
+<line x1="20.0" y1="700.0" x2="40.0" y2="700.0" stroke="#d97706" stroke-width="1.8"/>
+<text x="46.0" y="703.5">Management / DC link</text>
 </g></svg>

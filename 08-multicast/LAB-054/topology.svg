@@ -1,99 +1,110 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 679 168" width="679" height="168" role="img">
-<title>LAB-054 topology</title>
-<rect width="679" height="168" fill="#ffffff"/>
-<g stroke="#475569" stroke-width="1.6" stroke-linecap="round" fill="none">
-<path d="M104.4,39.0H112.8"/>
-<path d="M112.8,39.0H121.2"/>
-<path d="M121.2,39.0H129.6"/>
-<path d="M129.6,39.0H138.0"/>
-<path d="M138.0,39.0H146.4"/>
-<path d="M146.4,39.0H154.8"/>
-<path d="M154.8,39.0H163.2"/>
-<path d="M163.2,39.0H171.6"/>
-<path d="M171.6,39.0H180.0"/>
-<path d="M180.0,39.0H188.4"/>
-<path d="M188.4,39.0H196.8"/>
-<path d="M196.8,39.0H205.2"/>
-<path d="M205.2,39.0H213.6"/>
-<path d="M213.6,39.0H222.0"/>
-<path d="M222.0,39.0H230.4"/>
-<path d="M230.4,39.0H238.8"/>
-<path d="M238.8,39.0H247.2"/>
-<path d="M247.2,39.0H255.6"/>
-<path d="M255.6,39.0H264.0"/>
-<path d="M264.0,39.0H272.4"/>
-<path d="M272.4,39.0H280.8"/>
-<path d="M280.8,39.0H289.2"/>
-<path d="M289.2,39.0H297.6"/>
-<path d="M297.6,39.0H306.0"/>
-<path d="M306.0,39.0H314.4"/>
-<path d="M314.4,39.0H322.8"/>
-<path d="M322.8,39.0H331.2"/>
-<path d="M331.2,39.0H339.6"/>
-<path d="M41.4,48.0V66.0"/>
-<path d="M62.4,48.0L70.8,66.0"/>
-<path d="M427.8,48.0V66.0"/>
-<path d="M70.8,66.0L79.2,84.0"/>
-<path d="M427.8,66.0V84.0"/>
-<path d="M41.4,84.0V102.0"/>
-<path d="M79.2,84.0L87.6,102.0"/>
-<path d="M436.2,84.0V102.0"/>
-<path d="M436.2,102.0V120.0"/>
-<path d="M171.6,129.0H180.0"/>
-<path d="M180.0,129.0H188.4"/>
-<path d="M188.4,129.0H196.8"/>
-<path d="M196.8,129.0H205.2"/>
-<path d="M205.2,129.0H213.6"/>
-<path d="M213.6,129.0H222.0"/>
-<path d="M222.0,129.0H230.4"/>
-<path d="M230.4,129.0H238.8"/>
-<path d="M238.8,129.0H247.2"/>
-<path d="M247.2,129.0H255.6"/>
-<path d="M255.6,129.0H264.0"/>
-<path d="M264.0,129.0H272.4"/>
-<path d="M272.4,129.0H280.8"/>
-<path d="M280.8,129.0H289.2"/>
-<path d="M289.2,129.0H297.6"/>
-<path d="M297.6,129.0H306.0"/>
-<path d="M306.0,129.0H314.4"/>
-<path d="M314.4,129.0H322.8"/>
-<path d="M322.8,129.0H331.2"/>
-<path d="M331.2,129.0H339.6"/>
-<path d="M339.6,129.0H348.0"/>
-<path d="M348.0,129.0H356.4"/>
-<path d="M356.4,129.0H364.8"/>
-<path d="M448.8,129.0H457.2"/>
-<path d="M457.2,129.0H465.6"/>
-<path d="M465.6,129.0H474.0"/>
-<path d="M524.4,129.0H532.8"/>
-<path d="M532.8,129.0H541.2"/>
-<path d="M541.2,129.0H549.6"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1622 618" width="1622" height="618" role="img">
+<title>LAB-054 — Multicast Fundamentals</title>
+<defs>
+  <filter id="card-shadow" x="-6%" y="-6%" width="112%" height="118%">
+    <feDropShadow dx="0" dy="1.5" stdDeviation="2" flood-color="#0f172a" flood-opacity="0.08"/>
+  </filter>
+</defs>
+<rect width="1622" height="618" rx="10" fill="#ffffff" stroke="#e2e8f0" stroke-width="1.5"/>
+<rect x="0.75" y="0.75" width="1620.5" height="46" rx="9" fill="#f8fafc"/>
+<line x1="0" y1="47" x2="1622" y2="47" stroke="#e2e8f0" stroke-width="1"/>
+<text x="20" y="29" font-family="Inter, Segoe UI, system-ui, sans-serif" font-size="15" font-weight="700" fill="#0f172a">LAB-054 — Multicast Fundamentals</text>
+<text x="1602" y="29" text-anchor="end" font-family="Inter, Segoe UI, system-ui, sans-serif" font-size="11.5" fill="#64748b">6 nodes · 6 physical links · OSPF Core (Top Cost 30 / Bottom Cost 10) · Static RP R2 · Group 239.1.1.1</text>
+<g id="zones">
+<rect x="44.0" y="236.2" width="217.7" height="151.0" rx="10" fill="#eef2ff" fill-opacity="0.72" stroke="#a5b4fc" stroke-width="1.3"/>
+<text x="56.0" y="255.2" font-family="Inter, Segoe UI, system-ui, sans-serif" font-size="11.5" font-weight="700" fill="#4338ca">Source LAN</text>
+<text x="130.4" y="255.2" font-family="DejaVu Sans Mono, Menlo, Consolas, monospace" font-size="10.2" fill="#475569">10.0.1.0/24</text>
+<rect x="370.8" y="92.0" width="887.4" height="439.5" rx="10" fill="#eff6ff" fill-opacity="0.72" stroke="#93c5fd" stroke-width="1.3"/>
+<text x="382.8" y="111.0" font-family="Inter, Segoe UI, system-ui, sans-serif" font-size="11.5" font-weight="700" fill="#1d4ed8">Multicast OSPF Core</text>
+<text x="515.1" y="111.0" font-family="DejaVu Sans Mono, Menlo, Consolas, monospace" font-size="10.2" fill="#475569">Group Range 239.1.0.0/16 · Static RP 10.255.0.2 (R2)</text>
+<rect x="1379.8" y="236.2" width="198.2" height="151.0" rx="10" fill="#f0fdfa" fill-opacity="0.72" stroke="#5eead4" stroke-width="1.3"/>
+<text x="1566.0" y="255.2" text-anchor="end" font-family="DejaVu Sans Mono, Menlo, Consolas, monospace" font-size="10.2" fill="#475569">10.0.4.0/24</text>
+<text x="1486.4" y="255.2" text-anchor="end" font-family="Inter, Segoe UI, system-ui, sans-serif" font-size="11.5" font-weight="700" fill="#0f766e">Receiver LAN</text>
 </g>
-<g font-family="DejaVu Sans Mono, Menlo, Consolas, monospace" font-size="13.5" fill="#0f172a">
-<text x="146.4" y="25.5" textLength="168.0" lengthAdjust="spacingAndGlyphs" xml:space="preserve">10.0.12.0/24 cost 30</text>
-<text x="37.2" y="43.5" textLength="16.8" lengthAdjust="spacingAndGlyphs" xml:space="preserve" font-weight="bold">R1</text>
-<text x="54.0" y="43.5" textLength="42.0" lengthAdjust="spacingAndGlyphs" xml:space="preserve"> e0/0</text>
-<text x="348.0" y="43.5" textLength="42.0" lengthAdjust="spacingAndGlyphs" xml:space="preserve">e0/0 </text>
-<text x="390.0" y="43.5" textLength="16.8" lengthAdjust="spacingAndGlyphs" xml:space="preserve" font-weight="bold">R2</text>
-<text x="423.6" y="43.5" textLength="176.4" lengthAdjust="spacingAndGlyphs" xml:space="preserve">(Lo0 10.255.0.2 = RP)</text>
-<text x="70.8" y="61.5" textLength="33.6" lengthAdjust="spacingAndGlyphs" xml:space="preserve">e0/1</text>
-<text x="381.6" y="61.5" textLength="33.6" lengthAdjust="spacingAndGlyphs" xml:space="preserve">e0/1</text>
-<text x="20.4" y="79.5" textLength="33.6" lengthAdjust="spacingAndGlyphs" xml:space="preserve">e0/2</text>
-<text x="440.4" y="79.5" textLength="168.0" lengthAdjust="spacingAndGlyphs" xml:space="preserve">10.0.24.0/24 cost 30</text>
-<text x="96.0" y="97.5" textLength="168.0" lengthAdjust="spacingAndGlyphs" xml:space="preserve">10.0.13.0/24 cost 10</text>
-<text x="28.8" y="115.5" textLength="25.2" lengthAdjust="spacingAndGlyphs" xml:space="preserve" font-weight="bold">PC1</text>
-<text x="87.6" y="115.5" textLength="16.8" lengthAdjust="spacingAndGlyphs" xml:space="preserve" font-weight="bold">R3</text>
-<text x="104.4" y="115.5" textLength="58.8" lengthAdjust="spacingAndGlyphs" xml:space="preserve"> e0/0 (</text>
-<text x="163.2" y="115.5" textLength="16.8" lengthAdjust="spacingAndGlyphs" xml:space="preserve" font-weight="bold">R1</text>
-<text x="180.0" y="115.5" textLength="50.4" lengthAdjust="spacingAndGlyphs" xml:space="preserve"> e0/1)</text>
-<text x="390.0" y="115.5" textLength="33.6" lengthAdjust="spacingAndGlyphs" xml:space="preserve">e0/0</text>
-<text x="12.0" y="133.5" textLength="75.6" lengthAdjust="spacingAndGlyphs" xml:space="preserve">10.0.1.10</text>
-<text x="104.4" y="133.5" textLength="16.8" lengthAdjust="spacingAndGlyphs" xml:space="preserve" font-weight="bold">R3</text>
-<text x="121.2" y="133.5" textLength="42.0" lengthAdjust="spacingAndGlyphs" xml:space="preserve"> e0/1</text>
-<text x="373.2" y="133.5" textLength="33.6" lengthAdjust="spacingAndGlyphs" xml:space="preserve">e0/1</text>
-<text x="423.6" y="133.5" textLength="16.8" lengthAdjust="spacingAndGlyphs" xml:space="preserve" font-weight="bold">R4</text>
-<text x="482.4" y="133.5" textLength="33.6" lengthAdjust="spacingAndGlyphs" xml:space="preserve">e0/2</text>
-<text x="558.0" y="133.5" textLength="25.2" lengthAdjust="spacingAndGlyphs" xml:space="preserve" font-weight="bold">PC2</text>
-<text x="583.2" y="133.5" textLength="84.0" lengthAdjust="spacingAndGlyphs" xml:space="preserve"> 10.0.4.10</text>
-<text x="121.2" y="151.5" textLength="168.0" lengthAdjust="spacingAndGlyphs" xml:space="preserve">10.0.34.0/24 cost 10</text>
+<g id="links">
+<path d="M564.0,290.1 Q650.1,253.6 727.7,220.8" stroke="#334155" stroke-width="2.0" fill="none"/>
+<path d="M564.0,357.4 Q650.1,393.9 740.8,432.2" stroke="#334155" stroke-width="2.0" fill="none"/>
+<path d="M904.0,220.8 Q981.6,253.6 1070.6,291.3" stroke="#334155" stroke-width="2.0" fill="none"/>
+<path d="M891.0,432.2 Q981.6,393.9 1070.6,356.2" stroke="#334155" stroke-width="2.0" fill="none"/>
+<path d="M237.7,323.8 Q318.6,323.8 404.8,323.8" stroke="#64748b" stroke-width="1.6" fill="none"/>
+<path d="M1224.2,323.8 Q1313.1,323.8 1403.8,323.8" stroke="#64748b" stroke-width="1.6" fill="none"/>
+</g>
+<g id="overlays">
+</g>
+<g id="nodes">
+<rect x="404.8" y="287.5" width="159.2" height="72.5" rx="8" fill="#ffffff" stroke="#93c5fd" stroke-width="1.6" filter="url(#card-shadow)"/>
+<path d="M412.8,288.3 H556.0 Q563.2,288.3 563.2,295.5 V327.5 H405.6 V295.5 Q405.6,288.3 412.8,288.3 Z" fill="#eff6ff"/>
+<line x1="405.8" y1="327.5" x2="563.0" y2="327.5" stroke="#93c5fd" stroke-width="0.9"/>
+<g transform="translate(422.8,307.5)"><circle r="9.5" fill="#2563eb" /><g stroke="#ffffff" stroke-width="1.5" stroke-linecap="round" fill="none"><path d="M-5.5,0 H5.5 M0,-5.5 V5.5"/><path d="M3,-2.5 L5.5,0 L3,2.5 M-3,-2.5 L-5.5,0 L-3,2.5"/><path d="M-2.5,-3 L0,-5.5 L2.5,-3 M-2.5,3 L0,5.5 L2.5,3"/></g></g>
+<text x="438.8" y="305.5" font-family="Inter, Segoe UI, system-ui, sans-serif" font-size="12.5" font-weight="700" fill="#0f172a">R1</text><text x="438.8" y="319.5" font-family="Inter, Segoe UI, system-ui, sans-serif" font-size="10" font-weight="600" fill="#2563eb">First-Hop Router (FHR)</text>
+<text x="414.8" y="342.5" font-family="DejaVu Sans Mono, Menlo, Consolas, monospace" font-size="10.2" fill="#334155">Lo0 10.255.0.1/32</text>
+<rect x="727.7" y="140.0" width="176.2" height="87.0" rx="8" fill="#ffffff" stroke="#93c5fd" stroke-width="1.6" filter="url(#card-shadow)"/>
+<path d="M735.7,140.8 H896.0 Q903.2,140.8 903.2,148.0 V180.0 H728.5 V148.0 Q728.5,140.8 735.7,140.8 Z" fill="#eff6ff"/>
+<line x1="728.7" y1="180.0" x2="903.0" y2="180.0" stroke="#93c5fd" stroke-width="0.9"/>
+<g transform="translate(745.7,160.0)"><circle r="9.5" fill="#2563eb" /><g stroke="#ffffff" stroke-width="1.5" stroke-linecap="round" fill="none"><path d="M-5.5,0 H5.5 M0,-5.5 V5.5"/><path d="M3,-2.5 L5.5,0 L3,2.5 M-3,-2.5 L-5.5,0 L-3,2.5"/><path d="M-2.5,-3 L0,-5.5 L2.5,-3 M-2.5,3 L0,5.5 L2.5,3"/></g></g>
+<text x="761.7" y="158.0" font-family="Inter, Segoe UI, system-ui, sans-serif" font-size="12.5" font-weight="700" fill="#0f172a">R2</text><text x="761.7" y="172.0" font-family="Inter, Segoe UI, system-ui, sans-serif" font-size="10" font-weight="600" fill="#2563eb">Rendezvous Point (RP)</text>
+<text x="737.7" y="195.0" font-family="DejaVu Sans Mono, Menlo, Consolas, monospace" font-size="10.2" fill="#334155">Lo0 10.255.0.2/32 (RP)</text>
+<text x="737.7" y="209.5" font-family="DejaVu Sans Mono, Menlo, Consolas, monospace" font-size="10.2" fill="#334155">Expensive path (cost 30)</text>
+<rect x="740.8" y="420.5" width="150.2" height="87.0" rx="8" fill="#ffffff" stroke="#93c5fd" stroke-width="1.6" filter="url(#card-shadow)"/>
+<path d="M748.8,421.3 H883.0 Q890.2,421.3 890.2,428.5 V460.5 H741.6 V428.5 Q741.6,421.3 748.8,421.3 Z" fill="#eff6ff"/>
+<line x1="741.8" y1="460.5" x2="890.0" y2="460.5" stroke="#93c5fd" stroke-width="0.9"/>
+<g transform="translate(758.8,440.5)"><circle r="9.5" fill="#2563eb" /><g stroke="#ffffff" stroke-width="1.5" stroke-linecap="round" fill="none"><path d="M-5.5,0 H5.5 M0,-5.5 V5.5"/><path d="M3,-2.5 L5.5,0 L3,2.5 M-3,-2.5 L-5.5,0 L-3,2.5"/><path d="M-2.5,-3 L0,-5.5 L2.5,-3 M-2.5,3 L0,5.5 L2.5,3"/></g></g>
+<text x="774.8" y="438.5" font-family="Inter, Segoe UI, system-ui, sans-serif" font-size="12.5" font-weight="700" fill="#0f172a">R3</text><text x="774.8" y="452.5" font-family="Inter, Segoe UI, system-ui, sans-serif" font-size="10" font-weight="600" fill="#2563eb">SPT Transit Router</text>
+<text x="750.8" y="475.5" font-family="DejaVu Sans Mono, Menlo, Consolas, monospace" font-size="10.2" fill="#334155">Lo0 10.255.0.3/32</text>
+<text x="750.8" y="490.0" font-family="DejaVu Sans Mono, Menlo, Consolas, monospace" font-size="10.2" fill="#334155">Cheap path (cost 10)</text>
+<rect x="1070.6" y="287.5" width="153.6" height="72.5" rx="8" fill="#ffffff" stroke="#93c5fd" stroke-width="1.6" filter="url(#card-shadow)"/>
+<path d="M1078.6,288.3 H1216.2 Q1223.4,288.3 1223.4,295.5 V327.5 H1071.4 V295.5 Q1071.4,288.3 1078.6,288.3 Z" fill="#eff6ff"/>
+<line x1="1071.6" y1="327.5" x2="1223.2" y2="327.5" stroke="#93c5fd" stroke-width="0.9"/>
+<g transform="translate(1088.6,307.5)"><circle r="9.5" fill="#2563eb" /><g stroke="#ffffff" stroke-width="1.5" stroke-linecap="round" fill="none"><path d="M-5.5,0 H5.5 M0,-5.5 V5.5"/><path d="M3,-2.5 L5.5,0 L3,2.5 M-3,-2.5 L-5.5,0 L-3,2.5"/><path d="M-2.5,-3 L0,-5.5 L2.5,-3 M-2.5,3 L0,5.5 L2.5,3"/></g></g>
+<text x="1104.6" y="305.5" font-family="Inter, Segoe UI, system-ui, sans-serif" font-size="12.5" font-weight="700" fill="#0f172a">R4</text><text x="1104.6" y="319.5" font-family="Inter, Segoe UI, system-ui, sans-serif" font-size="10" font-weight="600" fill="#2563eb">Last-Hop Router (LHR)</text>
+<text x="1080.6" y="342.5" font-family="DejaVu Sans Mono, Menlo, Consolas, monospace" font-size="10.2" fill="#334155">Lo0 10.255.0.4/32</text>
+<rect x="68.0" y="280.2" width="169.7" height="87.0" rx="8" fill="#ffffff" stroke="#a5b4fc" stroke-width="1.6" filter="url(#card-shadow)"/>
+<path d="M76.0,281.1 H229.7 Q236.9,281.1 236.9,288.2 V320.2 H68.8 V288.2 Q68.8,281.1 76.0,281.1 Z" fill="#eef2ff"/>
+<line x1="69.0" y1="320.2" x2="236.7" y2="320.2" stroke="#a5b4fc" stroke-width="0.9"/>
+<g transform="translate(86.0,300.2)"><rect x="-9.5" y="-8" width="19" height="13" rx="2" fill="#4f46e5"/><rect x="-7.2" y="-5.8" width="14.4" height="8.5" rx="1" fill="#ffffff" opacity="0.9"/><path d="M-4,7.5 H4 M0,5 V7.5" stroke="#4f46e5" stroke-width="2" stroke-linecap="round"/></g>
+<text x="102.0" y="298.2" font-family="Inter, Segoe UI, system-ui, sans-serif" font-size="12.5" font-weight="700" fill="#0f172a">PC1</text><text x="102.0" y="312.2" font-family="Inter, Segoe UI, system-ui, sans-serif" font-size="10" font-weight="600" fill="#4f46e5">Encoder (Source)</text>
+<text x="78.0" y="335.2" font-family="DejaVu Sans Mono, Menlo, Consolas, monospace" font-size="10.2" fill="#334155">10.0.1.10/24 (gw .1)</text>
+<text x="78.0" y="349.8" font-family="DejaVu Sans Mono, Menlo, Consolas, monospace" font-size="10.2" fill="#334155">Stream 239.1.1.1 (AF41)</text>
+<rect x="1403.8" y="280.2" width="150.2" height="87.0" rx="8" fill="#ffffff" stroke="#a5b4fc" stroke-width="1.6" filter="url(#card-shadow)"/>
+<path d="M1411.8,281.1 H1546.0 Q1553.2,281.1 1553.2,288.2 V320.2 H1404.6 V288.2 Q1404.6,281.1 1411.8,281.1 Z" fill="#eef2ff"/>
+<line x1="1404.8" y1="320.2" x2="1553.0" y2="320.2" stroke="#a5b4fc" stroke-width="0.9"/>
+<g transform="translate(1421.8,300.2)"><rect x="-9.5" y="-8" width="19" height="13" rx="2" fill="#4f46e5"/><rect x="-7.2" y="-5.8" width="14.4" height="8.5" rx="1" fill="#ffffff" opacity="0.9"/><path d="M-4,7.5 H4 M0,5 V7.5" stroke="#4f46e5" stroke-width="2" stroke-linecap="round"/></g>
+<text x="1437.8" y="298.2" font-family="Inter, Segoe UI, system-ui, sans-serif" font-size="12.5" font-weight="700" fill="#0f172a">PC2</text><text x="1437.8" y="312.2" font-family="Inter, Segoe UI, system-ui, sans-serif" font-size="10" font-weight="600" fill="#4f46e5">Viewer (Receiver)</text>
+<text x="1413.8" y="335.2" font-family="DejaVu Sans Mono, Menlo, Consolas, monospace" font-size="10.2" fill="#334155">10.0.4.10/24 (gw .1)</text>
+<text x="1413.8" y="349.8" font-family="DejaVu Sans Mono, Menlo, Consolas, monospace" font-size="10.2" fill="#334155">IGMP join 239.1.1.1</text>
+</g>
+<g id="edge-labels">
+<rect x="570.7" y="269.8" width="47.9" height="14.5" rx="3" fill="#ffffff" fill-opacity="0.95" stroke="#cbd5e1" stroke-width="0.8"/><text x="594.7" y="280.3" text-anchor="middle" font-family="DejaVu Sans Mono, Menlo, Consolas, monospace" font-size="9.2" fill="#1e293b">e0/0 .1</text>
+<rect x="675.6" y="225.5" width="47.9" height="14.5" rx="3" fill="#ffffff" fill-opacity="0.95" stroke="#cbd5e1" stroke-width="0.8"/><text x="699.6" y="235.9" text-anchor="middle" font-family="DejaVu Sans Mono, Menlo, Consolas, monospace" font-size="9.2" fill="#1e293b">e0/0 .2</text>
+<rect x="561.8" y="217.5" width="88.4" height="30.0" rx="5" fill="#ffffff" fill-opacity="0.96" stroke="#94a3b8" stroke-width="1"/>
+<text x="606.0" y="230.0" text-anchor="middle" font-family="DejaVu Sans Mono, Menlo, Consolas, monospace" font-size="10" font-weight="600" fill="#0f172a">10.0.12.0/24</text><text x="606.0" y="243.0" text-anchor="middle" font-family="Inter, Segoe UI, system-ui, sans-serif" font-size="9.2" fill="#475569">OSPF cost 30</text>
+<rect x="568.8" y="362.4" width="47.9" height="14.5" rx="3" fill="#ffffff" fill-opacity="0.95" stroke="#cbd5e1" stroke-width="0.8"/><text x="592.8" y="372.8" text-anchor="middle" font-family="DejaVu Sans Mono, Menlo, Consolas, monospace" font-size="9.2" fill="#1e293b">e0/1 .1</text>
+<rect x="686.7" y="412.3" width="47.9" height="14.5" rx="3" fill="#ffffff" fill-opacity="0.95" stroke="#cbd5e1" stroke-width="0.8"/><text x="710.7" y="422.7" text-anchor="middle" font-family="DejaVu Sans Mono, Menlo, Consolas, monospace" font-size="9.2" fill="#1e293b">e0/0 .2</text>
+<rect x="565.0" y="401.4" width="88.4" height="30.0" rx="5" fill="#ffffff" fill-opacity="0.96" stroke="#94a3b8" stroke-width="1"/>
+<text x="609.2" y="413.9" text-anchor="middle" font-family="DejaVu Sans Mono, Menlo, Consolas, monospace" font-size="10" font-weight="600" fill="#0f172a">10.0.13.0/24</text><text x="609.2" y="426.9" text-anchor="middle" font-family="Inter, Segoe UI, system-ui, sans-serif" font-size="9.2" fill="#475569">OSPF cost 10</text>
+<rect x="907.8" y="225.3" width="47.9" height="14.5" rx="3" fill="#ffffff" fill-opacity="0.95" stroke="#cbd5e1" stroke-width="0.8"/><text x="931.8" y="235.7" text-anchor="middle" font-family="DejaVu Sans Mono, Menlo, Consolas, monospace" font-size="9.2" fill="#1e293b">e0/1 .1</text>
+<rect x="1015.5" y="270.9" width="47.9" height="14.5" rx="3" fill="#ffffff" fill-opacity="0.95" stroke="#cbd5e1" stroke-width="0.8"/><text x="1039.5" y="281.3" text-anchor="middle" font-family="DejaVu Sans Mono, Menlo, Consolas, monospace" font-size="9.2" fill="#1e293b">e0/0 .2</text>
+<rect x="982.2" y="217.8" width="88.4" height="30.0" rx="5" fill="#ffffff" fill-opacity="0.96" stroke="#94a3b8" stroke-width="1"/>
+<text x="1026.4" y="230.3" text-anchor="middle" font-family="DejaVu Sans Mono, Menlo, Consolas, monospace" font-size="10" font-weight="600" fill="#0f172a">10.0.24.0/24</text><text x="1026.4" y="243.3" text-anchor="middle" font-family="Inter, Segoe UI, system-ui, sans-serif" font-size="9.2" fill="#475569">OSPF cost 30</text>
+<rect x="896.7" y="412.4" width="47.9" height="14.5" rx="3" fill="#ffffff" fill-opacity="0.95" stroke="#cbd5e1" stroke-width="0.8"/><text x="920.6" y="422.9" text-anchor="middle" font-family="DejaVu Sans Mono, Menlo, Consolas, monospace" font-size="9.2" fill="#1e293b">e0/1 .1</text>
+<rect x="1017.4" y="361.3" width="47.9" height="14.5" rx="3" fill="#ffffff" fill-opacity="0.95" stroke="#cbd5e1" stroke-width="0.8"/><text x="1041.4" y="371.8" text-anchor="middle" font-family="DejaVu Sans Mono, Menlo, Consolas, monospace" font-size="9.2" fill="#1e293b">e0/1 .2</text>
+<rect x="979.0" y="401.1" width="88.4" height="30.0" rx="5" fill="#ffffff" fill-opacity="0.96" stroke="#94a3b8" stroke-width="1"/>
+<text x="1023.2" y="413.6" text-anchor="middle" font-family="DejaVu Sans Mono, Menlo, Consolas, monospace" font-size="10" font-weight="600" fill="#0f172a">10.0.34.0/24</text><text x="1023.2" y="426.6" text-anchor="middle" font-family="Inter, Segoe UI, system-ui, sans-serif" font-size="9.2" fill="#475569">OSPF cost 10</text>
+<rect x="245.1" y="316.5" width="30.8" height="14.5" rx="3" fill="#ffffff" fill-opacity="0.95" stroke="#cbd5e1" stroke-width="0.8"/><text x="260.5" y="326.9" text-anchor="middle" font-family="DejaVu Sans Mono, Menlo, Consolas, monospace" font-size="9.2" fill="#1e293b">eth0</text>
+<rect x="348.0" y="316.5" width="47.9" height="14.5" rx="3" fill="#ffffff" fill-opacity="0.95" stroke="#cbd5e1" stroke-width="0.8"/><text x="372.0" y="326.9" text-anchor="middle" font-family="DejaVu Sans Mono, Menlo, Consolas, monospace" font-size="9.2" fill="#1e293b">e0/2 .1</text>
+<rect x="278.8" y="292.8" width="82.2" height="18.0" rx="5" fill="#ffffff" fill-opacity="0.96" stroke="#94a3b8" stroke-width="1"/>
+<text x="319.9" y="305.2" text-anchor="middle" font-family="DejaVu Sans Mono, Menlo, Consolas, monospace" font-size="10" font-weight="600" fill="#0f172a">10.0.1.0/24</text>
+<rect x="1231.9" y="316.5" width="47.9" height="14.5" rx="3" fill="#ffffff" fill-opacity="0.95" stroke="#cbd5e1" stroke-width="0.8"/><text x="1255.9" y="326.9" text-anchor="middle" font-family="DejaVu Sans Mono, Menlo, Consolas, monospace" font-size="9.2" fill="#1e293b">e0/2 .1</text>
+<rect x="1364.8" y="316.5" width="30.8" height="14.5" rx="3" fill="#ffffff" fill-opacity="0.95" stroke="#cbd5e1" stroke-width="0.8"/><text x="1380.2" y="326.9" text-anchor="middle" font-family="DejaVu Sans Mono, Menlo, Consolas, monospace" font-size="9.2" fill="#1e293b">eth0</text>
+<rect x="1272.4" y="292.8" width="82.2" height="18.0" rx="5" fill="#ffffff" fill-opacity="0.96" stroke="#94a3b8" stroke-width="1"/>
+<text x="1313.5" y="305.2" text-anchor="middle" font-family="DejaVu Sans Mono, Menlo, Consolas, monospace" font-size="10" font-weight="600" fill="#0f172a">10.0.4.0/24</text>
+</g>
+<line x1="0" y1="572" x2="1622" y2="572" stroke="#e2e8f0" stroke-width="1"/>
+<g id="legend" font-family="Inter, Segoe UI, system-ui, sans-serif" font-size="10.5" fill="#475569">
+<g transform="translate(28.0,593.5)"><circle r="9.5" fill="#2563eb" /><g stroke="#ffffff" stroke-width="1.5" stroke-linecap="round" fill="none"><path d="M-5.5,0 H5.5 M0,-5.5 V5.5"/><path d="M3,-2.5 L5.5,0 L3,2.5 M-3,-2.5 L-5.5,0 L-3,2.5"/><path d="M-2.5,-3 L0,-5.5 L2.5,-3 M-2.5,3 L0,5.5 L2.5,3"/></g></g>
+<text x="42.0" y="597.0">Router (iol-xe)</text>
+<g transform="translate(158.2,593.5)"><rect x="-9.5" y="-8" width="19" height="13" rx="2" fill="#4f46e5"/><rect x="-7.2" y="-5.8" width="14.4" height="8.5" rx="1" fill="#ffffff" opacity="0.9"/><path d="M-4,7.5 H4 M0,5 V7.5" stroke="#4f46e5" stroke-width="2" stroke-linecap="round"/></g>
+<text x="172.2" y="597.0">Host (Alpine)</text>
+<line x1="268.6" y1="593.5" x2="288.6" y2="593.5" stroke="#334155" stroke-width="2.0"/>
+<text x="294.6" y="597.0">Routed / L3 link</text>
 </g></svg>

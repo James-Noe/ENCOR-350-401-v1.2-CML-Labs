@@ -1,38 +1,96 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 671 78" width="671" height="78" role="img">
-<title>LAB-036 topology</title>
-<rect width="671" height="78" fill="#ffffff"/>
-<g stroke="#475569" stroke-width="1.6" stroke-linecap="round" fill="none">
-<path d="M54.0,21.0H62.4"/>
-<path d="M62.4,21.0H70.8"/>
-<path d="M70.8,21.0H79.2"/>
-<path d="M213.6,21.0H222.0"/>
-<path d="M222.0,21.0H230.4"/>
-<path d="M230.4,21.0H238.8"/>
-<path d="M180.0,57.0H188.4"/>
-<path d="M188.4,57.0H196.8"/>
-<path d="M196.8,57.0H205.2"/>
-<path d="M314.4,57.0H322.8"/>
-<path d="M322.8,57.0H331.2"/>
-<path d="M331.2,57.0H339.6"/>
-<path d="M516.0,57.0H524.4"/>
-<path d="M524.4,57.0H532.8"/>
-<path d="M532.8,57.0H541.2"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1028 556" width="1028" height="556" role="img">
+<title>LAB-036 — Flexible NetFlow for the Branch Server Link</title>
+<defs>
+  <filter id="card-shadow" x="-6%" y="-6%" width="112%" height="118%">
+    <feDropShadow dx="0" dy="1.5" stdDeviation="2" flood-color="#0f172a" flood-opacity="0.08"/>
+  </filter>
+</defs>
+<rect width="1028" height="556" rx="10" fill="#ffffff" stroke="#e2e8f0" stroke-width="1.5"/>
+<rect x="0.75" y="0.75" width="1026.3" height="46" rx="9" fill="#f8fafc"/>
+<line x1="0" y1="47" x2="1028" y2="47" stroke="#e2e8f0" stroke-width="1"/>
+<text x="20" y="29" font-family="Inter, Segoe UI, system-ui, sans-serif" font-size="15" font-weight="700" fill="#0f172a">LAB-036 — Flexible NetFlow for the Branch Server Link</text>
+<text x="1008" y="29" text-anchor="end" font-family="Inter, Segoe UI, system-ui, sans-serif" font-size="11.5" fill="#64748b">5 nodes · 4 physical links · NetFlow Export (UDP 2055) to DC-NMS1</text>
+<g id="zones">
+<rect x="44.0" y="92.0" width="551.4" height="377.8" rx="10" fill="#eff6ff" fill-opacity="0.72" stroke="#93c5fd" stroke-width="1.3"/>
+<text x="56.0" y="111.0" font-family="Inter, Segoe UI, system-ui, sans-serif" font-size="11.5" font-weight="700" fill="#1d4ed8">Branch Site</text>
+<text x="136.8" y="111.0" font-family="DejaVu Sans Mono, Menlo, Consolas, monospace" font-size="10.2" fill="#475569">Observed Flows (e0/1 &lt;-&gt; e0/2)</text>
+<rect x="606.2" y="92.0" width="377.6" height="377.8" rx="10" fill="#fffbeb" fill-opacity="0.72" stroke="#fcd34d" stroke-width="1.3"/>
+<text x="618.2" y="111.0" font-family="Inter, Segoe UI, system-ui, sans-serif" font-size="11.5" font-weight="700" fill="#b45309">Veridian Data Centre</text>
+<text x="757.0" y="111.0" font-family="DejaVu Sans Mono, Menlo, Consolas, monospace" font-size="10.2" fill="#475569">Collector Segment · 10.50.50.0/24</text>
 </g>
-<g font-family="DejaVu Sans Mono, Menlo, Consolas, monospace" font-size="13.5" fill="#0f172a">
-<text x="20.4" y="25.5" textLength="25.2" lengthAdjust="spacingAndGlyphs" xml:space="preserve" font-weight="bold">PC1</text>
-<text x="87.6" y="25.5" textLength="50.4" lengthAdjust="spacingAndGlyphs" xml:space="preserve">e0/1 [</text>
-<text x="138.0" y="25.5" textLength="16.8" lengthAdjust="spacingAndGlyphs" xml:space="preserve" font-weight="bold">R1</text>
-<text x="154.8" y="25.5" textLength="50.4" lengthAdjust="spacingAndGlyphs" xml:space="preserve">] e0/2</text>
-<text x="247.2" y="25.5" textLength="33.6" lengthAdjust="spacingAndGlyphs" xml:space="preserve" font-weight="bold">SRV1</text>
-<text x="364.8" y="25.5" textLength="58.8" lengthAdjust="spacingAndGlyphs" xml:space="preserve" font-weight="bold">DC-NMS1</text>
-<text x="20.4" y="43.5" textLength="84.0" lengthAdjust="spacingAndGlyphs" xml:space="preserve">10.0.10.10</text>
-<text x="121.2" y="43.5" textLength="117.6" lengthAdjust="spacingAndGlyphs" xml:space="preserve">Lo0 10.255.0.1</text>
-<text x="255.6" y="43.5" textLength="84.0" lengthAdjust="spacingAndGlyphs" xml:space="preserve">10.0.20.20</text>
-<text x="381.6" y="43.5" textLength="92.4" lengthAdjust="spacingAndGlyphs" xml:space="preserve">10.50.50.60</text>
-<text x="138.0" y="61.5" textLength="33.6" lengthAdjust="spacingAndGlyphs" xml:space="preserve">e0/0</text>
-<text x="213.6" y="61.5" textLength="92.4" lengthAdjust="spacingAndGlyphs" xml:space="preserve">10.0.1.0/31</text>
-<text x="348.0" y="61.5" textLength="50.4" lengthAdjust="spacingAndGlyphs" xml:space="preserve">e0/0 [</text>
-<text x="398.4" y="61.5" textLength="58.8" lengthAdjust="spacingAndGlyphs" xml:space="preserve" font-weight="bold">DC-RTR1</text>
-<text x="457.2" y="61.5" textLength="50.4" lengthAdjust="spacingAndGlyphs" xml:space="preserve">] e0/1</text>
-<text x="549.6" y="61.5" textLength="109.2" lengthAdjust="spacingAndGlyphs" xml:space="preserve">10.50.50.0/24</text>
+<g id="links">
+<path d="M421.6,181.5 Q554.5,181.5 724.0,181.5" stroke="#334155" stroke-width="2.0" fill="none"/>
+<path d="M281.0,225.0 Q229.5,292.9 178.0,360.8" stroke="#64748b" stroke-width="1.6" fill="none"/>
+<path d="M347.0,225.0 Q398.5,292.9 450.0,360.8" stroke="#64748b" stroke-width="1.6" fill="none"/>
+<path d="M795.0,225.0 Q795.0,292.9 795.0,360.8" stroke="#d97706" stroke-width="1.8" fill="none"/>
+</g>
+<g id="overlays">
+</g>
+<g id="nodes">
+<rect x="206.4" y="138.0" width="215.2" height="87.0" rx="8" fill="#ffffff" stroke="#93c5fd" stroke-width="1.6" filter="url(#card-shadow)"/>
+<path d="M214.4,138.8 H413.6 Q420.8,138.8 420.8,146.0 V178.0 H207.2 V146.0 Q207.2,138.8 214.4,138.8 Z" fill="#eff6ff"/>
+<line x1="207.4" y1="178.0" x2="420.6" y2="178.0" stroke="#93c5fd" stroke-width="0.9"/>
+<g transform="translate(224.4,158.0)"><circle r="9.5" fill="#2563eb" /><g stroke="#ffffff" stroke-width="1.5" stroke-linecap="round" fill="none"><path d="M-5.5,0 H5.5 M0,-5.5 V5.5"/><path d="M3,-2.5 L5.5,0 L3,2.5 M-3,-2.5 L-5.5,0 L-3,2.5"/><path d="M-2.5,-3 L0,-5.5 L2.5,-3 M-2.5,3 L0,5.5 L2.5,3"/></g></g>
+<text x="240.4" y="156.0" font-family="Inter, Segoe UI, system-ui, sans-serif" font-size="12.5" font-weight="700" fill="#0f172a">R1</text><text x="240.4" y="170.0" font-family="Inter, Segoe UI, system-ui, sans-serif" font-size="10" font-weight="600" fill="#2563eb">Branch Router · NetFlow Exporter</text>
+<text x="216.4" y="193.0" font-family="DejaVu Sans Mono, Menlo, Consolas, monospace" font-size="10.2" fill="#334155">Lo0 10.255.0.1/32</text>
+<text x="216.4" y="207.5" font-family="DejaVu Sans Mono, Menlo, Consolas, monospace" font-size="10.2" fill="#334155">Export -&gt; 10.50.50.60:2055</text>
+<rect x="724.0" y="138.0" width="142.0" height="87.0" rx="8" fill="#ffffff" stroke="#93c5fd" stroke-width="1.6" filter="url(#card-shadow)"/>
+<path d="M732.0,138.8 H858.0 Q865.2,138.8 865.2,146.0 V178.0 H724.8 V146.0 Q724.8,138.8 732.0,138.8 Z" fill="#eff6ff"/>
+<line x1="725.0" y1="178.0" x2="865.0" y2="178.0" stroke="#93c5fd" stroke-width="0.9"/>
+<g transform="translate(742.0,158.0)"><circle r="9.5" fill="#2563eb" /><g stroke="#ffffff" stroke-width="1.5" stroke-linecap="round" fill="none"><path d="M-5.5,0 H5.5 M0,-5.5 V5.5"/><path d="M3,-2.5 L5.5,0 L3,2.5 M-3,-2.5 L-5.5,0 L-3,2.5"/><path d="M-2.5,-3 L0,-5.5 L2.5,-3 M-2.5,3 L0,5.5 L2.5,3"/></g></g>
+<text x="758.0" y="156.0" font-family="Inter, Segoe UI, system-ui, sans-serif" font-size="12.5" font-weight="700" fill="#0f172a">DC-RTR1</text><text x="758.0" y="170.0" font-family="Inter, Segoe UI, system-ui, sans-serif" font-size="10" font-weight="600" fill="#2563eb">DC Router</text>
+<text x="734.0" y="193.0" font-family="DejaVu Sans Mono, Menlo, Consolas, monospace" font-size="10.2" fill="#334155">e0/0 10.0.1.1/31</text>
+<text x="734.0" y="207.5" font-family="DejaVu Sans Mono, Menlo, Consolas, monospace" font-size="10.2" fill="#334155">e0/1 10.50.50.1/24</text>
+<rect x="74.0" y="360.8" width="142.0" height="87.0" rx="8" fill="#ffffff" stroke="#a5b4fc" stroke-width="1.6" filter="url(#card-shadow)"/>
+<path d="M82.0,361.6 H208.0 Q215.2,361.6 215.2,368.8 V400.8 H74.8 V368.8 Q74.8,361.6 82.0,361.6 Z" fill="#eef2ff"/>
+<line x1="75.0" y1="400.8" x2="215.0" y2="400.8" stroke="#a5b4fc" stroke-width="0.9"/>
+<g transform="translate(92.0,380.8)"><rect x="-9.5" y="-8" width="19" height="13" rx="2" fill="#4f46e5"/><rect x="-7.2" y="-5.8" width="14.4" height="8.5" rx="1" fill="#ffffff" opacity="0.9"/><path d="M-4,7.5 H4 M0,5 V7.5" stroke="#4f46e5" stroke-width="2" stroke-linecap="round"/></g>
+<text x="108.0" y="378.8" font-family="Inter, Segoe UI, system-ui, sans-serif" font-size="12.5" font-weight="700" fill="#0f172a">PC1</text><text x="108.0" y="392.8" font-family="Inter, Segoe UI, system-ui, sans-serif" font-size="10" font-weight="600" fill="#4f46e5">Branch User Host</text>
+<text x="84.0" y="415.8" font-family="DejaVu Sans Mono, Menlo, Consolas, monospace" font-size="10.2" fill="#334155">10.0.10.10/24</text>
+<text x="84.0" y="430.2" font-family="DejaVu Sans Mono, Menlo, Consolas, monospace" font-size="10.2" fill="#334155">gw 10.0.10.1</text>
+<rect x="400.6" y="360.8" width="164.8" height="87.0" rx="8" fill="#ffffff" stroke="#a5b4fc" stroke-width="1.6" filter="url(#card-shadow)"/>
+<path d="M408.6,361.6 H557.4 Q564.6,361.6 564.6,368.8 V400.8 H401.4 V368.8 Q401.4,361.6 408.6,361.6 Z" fill="#eef2ff"/>
+<line x1="401.6" y1="400.8" x2="564.4" y2="400.8" stroke="#a5b4fc" stroke-width="0.9"/>
+<g transform="translate(418.6,380.8)"><rect x="-9.5" y="-8" width="19" height="13" rx="2" fill="#4f46e5"/><rect x="-7.2" y="-5.8" width="14.4" height="8.5" rx="1" fill="#ffffff" opacity="0.9"/><path d="M-4,7.5 H4 M0,5 V7.5" stroke="#4f46e5" stroke-width="2" stroke-linecap="round"/></g>
+<text x="434.6" y="378.8" font-family="Inter, Segoe UI, system-ui, sans-serif" font-size="12.5" font-weight="700" fill="#0f172a">SRV1</text><text x="434.6" y="392.8" font-family="Inter, Segoe UI, system-ui, sans-serif" font-size="10" font-weight="600" fill="#4f46e5">Branch Server · HTTP 80</text>
+<text x="410.6" y="415.8" font-family="DejaVu Sans Mono, Menlo, Consolas, monospace" font-size="10.2" fill="#334155">10.0.20.20/24</text>
+<text x="410.6" y="430.2" font-family="DejaVu Sans Mono, Menlo, Consolas, monospace" font-size="10.2" fill="#334155">gw 10.0.20.1</text>
+<rect x="704.2" y="360.8" width="181.6" height="87.0" rx="8" fill="#ffffff" stroke="#fcd34d" stroke-width="1.6" filter="url(#card-shadow)"/>
+<path d="M712.2,361.6 H877.8 Q885.0,361.6 885.0,368.8 V400.8 H705.0 V368.8 Q705.0,361.6 712.2,361.6 Z" fill="#fffbeb"/>
+<line x1="705.2" y1="400.8" x2="884.8" y2="400.8" stroke="#fcd34d" stroke-width="0.9"/>
+<g transform="translate(722.2,380.8)"><rect x="-9" y="-9" width="18" height="7.5" rx="2" fill="#d97706"/><rect x="-9" y="1" width="18" height="7.5" rx="2" fill="#d97706"/><circle cx="5" cy="-5.2" r="1.3" fill="#ffffff"/><circle cx="5" cy="4.8" r="1.3" fill="#ffffff"/><path d="M-6,-5.2 H1 M-6,4.8 H1" stroke="#ffffff" stroke-width="1.4" stroke-linecap="round"/></g>
+<text x="738.2" y="378.8" font-family="Inter, Segoe UI, system-ui, sans-serif" font-size="12.5" font-weight="700" fill="#0f172a">DC-NMS1</text><text x="738.2" y="392.8" font-family="Inter, Segoe UI, system-ui, sans-serif" font-size="10" font-weight="600" fill="#d97706">Flow Collector (net-tools)</text>
+<text x="714.2" y="415.8" font-family="DejaVu Sans Mono, Menlo, Consolas, monospace" font-size="10.2" fill="#334155">10.50.50.60/24</text>
+<text x="714.2" y="430.2" font-family="DejaVu Sans Mono, Menlo, Consolas, monospace" font-size="10.2" fill="#334155">UDP 2055 · tshark</text>
+</g>
+<g id="edge-labels">
+<rect x="426.1" y="174.2" width="47.9" height="14.5" rx="3" fill="#ffffff" fill-opacity="0.95" stroke="#cbd5e1" stroke-width="0.8"/><text x="450.1" y="184.7" text-anchor="middle" font-family="DejaVu Sans Mono, Menlo, Consolas, monospace" font-size="9.2" fill="#1e293b">e0/0 .0</text>
+<rect x="664.6" y="174.2" width="47.9" height="14.5" rx="3" fill="#ffffff" fill-opacity="0.95" stroke="#cbd5e1" stroke-width="0.8"/><text x="688.6" y="184.7" text-anchor="middle" font-family="DejaVu Sans Mono, Menlo, Consolas, monospace" font-size="9.2" fill="#1e293b">e0/0 .1</text>
+<rect x="522.5" y="150.5" width="82.2" height="18.0" rx="5" fill="#ffffff" fill-opacity="0.96" stroke="#94a3b8" stroke-width="1"/>
+<text x="563.6" y="163.0" text-anchor="middle" font-family="DejaVu Sans Mono, Menlo, Consolas, monospace" font-size="10" font-weight="600" fill="#0f172a">10.0.1.0/31</text>
+<rect x="248.0" y="229.7" width="47.9" height="14.5" rx="3" fill="#ffffff" fill-opacity="0.95" stroke="#cbd5e1" stroke-width="0.8"/><text x="271.9" y="240.1" text-anchor="middle" font-family="DejaVu Sans Mono, Menlo, Consolas, monospace" font-size="9.2" fill="#1e293b">e0/1 .1</text>
+<rect x="171.7" y="341.6" width="30.8" height="14.5" rx="3" fill="#ffffff" fill-opacity="0.95" stroke="#cbd5e1" stroke-width="0.8"/><text x="187.1" y="352.0" text-anchor="middle" font-family="DejaVu Sans Mono, Menlo, Consolas, monospace" font-size="9.2" fill="#1e293b">eth0</text>
+<rect x="133.3" y="279.9" width="88.4" height="18.0" rx="5" fill="#ffffff" fill-opacity="0.96" stroke="#94a3b8" stroke-width="1"/>
+<text x="177.5" y="292.4" text-anchor="middle" font-family="DejaVu Sans Mono, Menlo, Consolas, monospace" font-size="10" font-weight="600" fill="#0f172a">10.0.10.0/24</text>
+<rect x="332.1" y="229.7" width="47.9" height="14.5" rx="3" fill="#ffffff" fill-opacity="0.95" stroke="#cbd5e1" stroke-width="0.8"/><text x="356.1" y="240.1" text-anchor="middle" font-family="DejaVu Sans Mono, Menlo, Consolas, monospace" font-size="9.2" fill="#1e293b">e0/2 .1</text>
+<rect x="425.5" y="341.6" width="30.8" height="14.5" rx="3" fill="#ffffff" fill-opacity="0.95" stroke="#cbd5e1" stroke-width="0.8"/><text x="440.9" y="352.0" text-anchor="middle" font-family="DejaVu Sans Mono, Menlo, Consolas, monospace" font-size="9.2" fill="#1e293b">eth0</text>
+<rect x="406.3" y="279.9" width="88.4" height="18.0" rx="5" fill="#ffffff" fill-opacity="0.96" stroke="#94a3b8" stroke-width="1"/>
+<text x="450.5" y="292.4" text-anchor="middle" font-family="DejaVu Sans Mono, Menlo, Consolas, monospace" font-size="10" font-weight="600" fill="#0f172a">10.0.20.0/24</text>
+<rect x="771.0" y="232.8" width="47.9" height="14.5" rx="3" fill="#ffffff" fill-opacity="0.95" stroke="#cbd5e1" stroke-width="0.8"/><text x="795.0" y="243.2" text-anchor="middle" font-family="DejaVu Sans Mono, Menlo, Consolas, monospace" font-size="9.2" fill="#1e293b">e0/1 .1</text>
+<rect x="768.2" y="338.5" width="53.6" height="14.5" rx="3" fill="#ffffff" fill-opacity="0.95" stroke="#cbd5e1" stroke-width="0.8"/><text x="795.0" y="348.9" text-anchor="middle" font-family="DejaVu Sans Mono, Menlo, Consolas, monospace" font-size="9.2" fill="#1e293b">eth0 .60</text>
+<rect x="805.7" y="283.9" width="94.6" height="18.0" rx="5" fill="#ffffff" fill-opacity="0.96" stroke="#94a3b8" stroke-width="1"/>
+<text x="853.0" y="296.4" text-anchor="middle" font-family="DejaVu Sans Mono, Menlo, Consolas, monospace" font-size="10" font-weight="600" fill="#0f172a">10.50.50.0/24</text>
+</g>
+<line x1="0" y1="510" x2="1028" y2="510" stroke="#e2e8f0" stroke-width="1"/>
+<g id="legend" font-family="Inter, Segoe UI, system-ui, sans-serif" font-size="10.5" fill="#475569">
+<g transform="translate(28.0,531.8)"><circle r="9.5" fill="#2563eb" /><g stroke="#ffffff" stroke-width="1.5" stroke-linecap="round" fill="none"><path d="M-5.5,0 H5.5 M0,-5.5 V5.5"/><path d="M3,-2.5 L5.5,0 L3,2.5 M-3,-2.5 L-5.5,0 L-3,2.5"/><path d="M-2.5,-3 L0,-5.5 L2.5,-3 M-2.5,3 L0,5.5 L2.5,3"/></g></g>
+<text x="42.0" y="535.2">Router (iol-xe)</text>
+<g transform="translate(158.2,531.8)"><rect x="-9.5" y="-8" width="19" height="13" rx="2" fill="#4f46e5"/><rect x="-7.2" y="-5.8" width="14.4" height="8.5" rx="1" fill="#ffffff" opacity="0.9"/><path d="M-4,7.5 H4 M0,5 V7.5" stroke="#4f46e5" stroke-width="2" stroke-linecap="round"/></g>
+<text x="172.2" y="535.2">Host (Alpine)</text>
+<g transform="translate(276.6,531.8)"><rect x="-9" y="-9" width="18" height="7.5" rx="2" fill="#d97706"/><rect x="-9" y="1" width="18" height="7.5" rx="2" fill="#d97706"/><circle cx="5" cy="-5.2" r="1.3" fill="#ffffff"/><circle cx="5" cy="4.8" r="1.3" fill="#ffffff"/><path d="M-6,-5.2 H1 M-6,4.8 H1" stroke="#ffffff" stroke-width="1.4" stroke-linecap="round"/></g>
+<text x="290.6" y="535.2">Service (NMS)</text>
+<line x1="387.1" y1="531.8" x2="407.1" y2="531.8" stroke="#334155" stroke-width="2.0"/>
+<text x="413.1" y="535.2">Routed / L3 link</text>
+<line x1="525.2" y1="531.8" x2="545.2" y2="531.8" stroke="#d97706" stroke-width="1.8"/>
+<text x="551.2" y="535.2">Management / DC link</text>
 </g></svg>

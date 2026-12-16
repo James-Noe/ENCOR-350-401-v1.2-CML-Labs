@@ -1,44 +1,88 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 620 168" width="620" height="168" role="img">
-<title>LAB-033 topology</title>
-<rect width="620" height="168" fill="#ffffff"/>
-<g stroke="#475569" stroke-width="1.6" stroke-linecap="round" fill="none">
-<path d="M180.0,39.0H188.4"/>
-<path d="M188.4,39.0H196.8"/>
-<path d="M196.8,39.0H205.2"/>
-<path d="M205.2,39.0H213.6"/>
-<path d="M213.6,39.0H222.0"/>
-<path d="M222.0,39.0H230.4"/>
-<path d="M230.4,39.0H238.8"/>
-<path d="M238.8,39.0H247.2"/>
-<path d="M247.2,39.0H255.6"/>
-<path d="M255.6,39.0H264.0"/>
-<path d="M264.0,39.0H272.4"/>
-<path d="M272.4,39.0H280.8"/>
-<path d="M280.8,39.0H289.2"/>
-<path d="M289.2,39.0H297.6"/>
-<path d="M297.6,39.0H306.0"/>
-<path d="M306.0,39.0H314.4"/>
-<path d="M314.4,39.0H322.8"/>
-<path d="M322.8,39.0H331.2"/>
-<path d="M331.2,39.0H339.6"/>
-<path d="M402.6,66.0V84.0"/>
-<path d="M373.2,102.0L364.8,120.0"/>
-<path d="M474.0,102.0L482.4,120.0"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 902 698" width="902" height="698" role="img">
+<title>LAB-033 — Central AAA with a Safe Fallback</title>
+<defs>
+  <filter id="card-shadow" x="-6%" y="-6%" width="112%" height="118%">
+    <feDropShadow dx="0" dy="1.5" stdDeviation="2" flood-color="#0f172a" flood-opacity="0.08"/>
+  </filter>
+</defs>
+<rect width="902" height="698" rx="10" fill="#ffffff" stroke="#e2e8f0" stroke-width="1.5"/>
+<rect x="0.75" y="0.75" width="900.3" height="46" rx="9" fill="#f8fafc"/>
+<line x1="0" y1="47" x2="902" y2="47" stroke="#e2e8f0" stroke-width="1"/>
+<text x="20" y="29" font-family="Inter, Segoe UI, system-ui, sans-serif" font-size="15" font-weight="700" fill="#0f172a">LAB-033 — Central AAA with a Safe Fallback</text>
+<text x="882" y="29" text-anchor="end" font-family="Inter, Segoe UI, system-ui, sans-serif" font-size="11.5" fill="#64748b">5 nodes · 4 physical links · RADIUS (UDP 1812/1813) + Local Break-Glass Fallback</text>
+<g id="zones">
+<rect x="44.0" y="94.0" width="199.7" height="153.0" rx="10" fill="#eff6ff" fill-opacity="0.72" stroke="#93c5fd" stroke-width="1.3"/>
+<text x="56.0" y="113.0" font-family="Inter, Segoe UI, system-ui, sans-serif" font-size="11.5" font-weight="700" fill="#1d4ed8">Branch Pilot</text>
+<text x="143.3" y="113.0" font-family="DejaVu Sans Mono, Menlo, Consolas, monospace" font-size="10.2" fill="#475569">AAA Client</text>
+<rect x="296.8" y="92.0" width="561.0" height="520.0" rx="10" fill="#fffbeb" fill-opacity="0.72" stroke="#fcd34d" stroke-width="1.3"/>
+<text x="308.8" y="111.0" font-family="Inter, Segoe UI, system-ui, sans-serif" font-size="11.5" font-weight="700" fill="#b45309">Veridian Data Centre</text>
+<text x="447.6" y="111.0" font-family="DejaVu Sans Mono, Menlo, Consolas, monospace" font-size="10.2" fill="#475569">Management Segment · 10.50.50.0/24</text>
 </g>
-<g font-family="DejaVu Sans Mono, Menlo, Consolas, monospace" font-size="13.5" fill="#0f172a">
-<text x="37.2" y="25.5" textLength="16.8" lengthAdjust="spacingAndGlyphs" xml:space="preserve" font-weight="bold">R1</text>
-<text x="54.0" y="25.5" textLength="142.8" lengthAdjust="spacingAndGlyphs" xml:space="preserve"> (Lo0 10.255.0.1)</text>
-<text x="356.4" y="25.5" textLength="58.8" lengthAdjust="spacingAndGlyphs" xml:space="preserve" font-weight="bold">DC-RTR1</text>
-<text x="415.2" y="25.5" textLength="151.2" lengthAdjust="spacingAndGlyphs" xml:space="preserve"> (Lo0 10.255.50.1)</text>
-<text x="37.2" y="43.5" textLength="134.4" lengthAdjust="spacingAndGlyphs" xml:space="preserve">e0/0 10.0.1.1/31</text>
-<text x="348.0" y="43.5" textLength="134.4" lengthAdjust="spacingAndGlyphs" xml:space="preserve">e0/0 10.0.1.0/31</text>
-<text x="356.4" y="61.5" textLength="151.2" lengthAdjust="spacingAndGlyphs" xml:space="preserve">e0/1 10.50.50.1/24</text>
-<text x="373.2" y="97.5" textLength="42.0" lengthAdjust="spacingAndGlyphs" xml:space="preserve" font-weight="bold">DC-SW</text>
-<text x="415.2" y="97.5" textLength="159.6" lengthAdjust="spacingAndGlyphs" xml:space="preserve"> (unmanaged switch)</text>
-<text x="196.8" y="133.5" textLength="58.8" lengthAdjust="spacingAndGlyphs" xml:space="preserve" font-weight="bold">DC-AAA1</text>
-<text x="255.6" y="133.5" textLength="100.8" lengthAdjust="spacingAndGlyphs" xml:space="preserve"> 10.50.50.52</text>
-<text x="448.8" y="133.5" textLength="58.8" lengthAdjust="spacingAndGlyphs" xml:space="preserve" font-weight="bold">DC-NMS1</text>
-<text x="507.6" y="133.5" textLength="100.8" lengthAdjust="spacingAndGlyphs" xml:space="preserve"> 10.50.50.60</text>
-<text x="196.8" y="151.5" textLength="193.2" lengthAdjust="spacingAndGlyphs" xml:space="preserve">(RADIUS, UDP 1812/1813)</text>
-<text x="448.8" y="151.5" textLength="142.8" lengthAdjust="spacingAndGlyphs" xml:space="preserve">(management host)</text>
+<g id="links">
+<path d="M215.7,181.5 Q364.8,181.5 514.8,181.5" stroke="#334155" stroke-width="2.0" fill="none"/>
+<path d="M585.8,225.0 Q585.8,272.2 585.8,326.8" stroke="#d97706" stroke-width="1.8" fill="none"/>
+<path d="M552.1,399.2 Q501.3,453.8 457.3,501.0" stroke="#d97706" stroke-width="1.8" fill="none"/>
+<path d="M619.6,399.2 Q670.3,453.8 714.3,501.0" stroke="#d97706" stroke-width="1.8" fill="none"/>
+</g>
+<g id="overlays">
+</g>
+<g id="nodes">
+<rect x="72.0" y="138.0" width="143.7" height="87.0" rx="8" fill="#ffffff" stroke="#93c5fd" stroke-width="1.6" filter="url(#card-shadow)"/>
+<path d="M80.0,138.8 H207.7 Q214.9,138.8 214.9,146.0 V178.0 H72.8 V146.0 Q72.8,138.8 80.0,138.8 Z" fill="#eff6ff"/>
+<line x1="73.0" y1="178.0" x2="214.7" y2="178.0" stroke="#93c5fd" stroke-width="0.9"/>
+<g transform="translate(90.0,158.0)"><circle r="9.5" fill="#2563eb" /><g stroke="#ffffff" stroke-width="1.5" stroke-linecap="round" fill="none"><path d="M-5.5,0 H5.5 M0,-5.5 V5.5"/><path d="M3,-2.5 L5.5,0 L3,2.5 M-3,-2.5 L-5.5,0 L-3,2.5"/><path d="M-2.5,-3 L0,-5.5 L2.5,-3 M-2.5,3 L0,5.5 L2.5,3"/></g></g>
+<text x="106.0" y="156.0" font-family="Inter, Segoe UI, system-ui, sans-serif" font-size="12.5" font-weight="700" fill="#0f172a">R1</text><text x="106.0" y="170.0" font-family="Inter, Segoe UI, system-ui, sans-serif" font-size="10" font-weight="600" fill="#2563eb">Branch Pilot Router</text>
+<text x="82.0" y="193.0" font-family="DejaVu Sans Mono, Menlo, Consolas, monospace" font-size="10.2" fill="#334155">Lo0 10.255.0.1/32</text>
+<text x="82.0" y="207.5" font-family="DejaVu Sans Mono, Menlo, Consolas, monospace" font-size="10.2" fill="#334155">SSH / RADIUS client</text>
+<rect x="514.8" y="138.0" width="142.0" height="87.0" rx="8" fill="#ffffff" stroke="#93c5fd" stroke-width="1.6" filter="url(#card-shadow)"/>
+<path d="M522.8,138.8 H648.8 Q656.0,138.8 656.0,146.0 V178.0 H515.6 V146.0 Q515.6,138.8 522.8,138.8 Z" fill="#eff6ff"/>
+<line x1="515.8" y1="178.0" x2="655.8" y2="178.0" stroke="#93c5fd" stroke-width="0.9"/>
+<g transform="translate(532.8,158.0)"><circle r="9.5" fill="#2563eb" /><g stroke="#ffffff" stroke-width="1.5" stroke-linecap="round" fill="none"><path d="M-5.5,0 H5.5 M0,-5.5 V5.5"/><path d="M3,-2.5 L5.5,0 L3,2.5 M-3,-2.5 L-5.5,0 L-3,2.5"/><path d="M-2.5,-3 L0,-5.5 L2.5,-3 M-2.5,3 L0,5.5 L2.5,3"/></g></g>
+<text x="548.8" y="156.0" font-family="Inter, Segoe UI, system-ui, sans-serif" font-size="12.5" font-weight="700" fill="#0f172a">DC-RTR1</text><text x="548.8" y="170.0" font-family="Inter, Segoe UI, system-ui, sans-serif" font-size="10" font-weight="600" fill="#2563eb">DC Router</text>
+<text x="524.8" y="193.0" font-family="DejaVu Sans Mono, Menlo, Consolas, monospace" font-size="10.2" fill="#334155">Lo0 10.255.50.1/32</text>
+<text x="524.8" y="207.5" font-family="DejaVu Sans Mono, Menlo, Consolas, monospace" font-size="10.2" fill="#334155">e0/1 10.50.50.1/24</text>
+<rect x="514.8" y="326.8" width="142.0" height="72.5" rx="8" fill="#ffffff" stroke="#94a3b8" stroke-width="1.6" filter="url(#card-shadow)"/>
+<path d="M522.8,327.6 H648.8 Q656.0,327.6 656.0,334.8 V366.8 H515.6 V334.8 Q515.6,327.6 522.8,327.6 Z" fill="#f1f5f9"/>
+<line x1="515.8" y1="366.8" x2="655.8" y2="366.8" stroke="#94a3b8" stroke-width="0.9"/>
+<g transform="translate(532.8,346.8)"><rect x="-10" y="-6.5" width="20" height="13" rx="2.5" fill="#475569"/><g fill="#ffffff"><rect x="-7" y="-2" width="3" height="4" rx="0.5"/><rect x="-1.5" y="-2" width="3" height="4" rx="0.5"/><rect x="4" y="-2" width="3" height="4" rx="0.5"/></g></g>
+<text x="548.8" y="344.8" font-family="Inter, Segoe UI, system-ui, sans-serif" font-size="12.5" font-weight="700" fill="#0f172a">DC-SW</text><text x="548.8" y="358.8" font-family="Inter, Segoe UI, system-ui, sans-serif" font-size="10" font-weight="600" fill="#475569">DC MGMT Switch</text>
+<text x="524.8" y="381.8" font-family="DejaVu Sans Mono, Menlo, Consolas, monospace" font-size="10.2" fill="#334155">10.50.50.0/24</text>
+<rect x="328.8" y="501.0" width="176.0" height="87.0" rx="8" fill="#ffffff" stroke="#fcd34d" stroke-width="1.6" filter="url(#card-shadow)"/>
+<path d="M336.8,501.8 H496.8 Q504.0,501.8 504.0,509.0 V541.0 H329.6 V509.0 Q329.6,501.8 336.8,501.8 Z" fill="#fffbeb"/>
+<line x1="329.8" y1="541.0" x2="503.8" y2="541.0" stroke="#fcd34d" stroke-width="0.9"/>
+<g transform="translate(346.8,521.0)"><rect x="-9" y="-9" width="18" height="7.5" rx="2" fill="#d97706"/><rect x="-9" y="1" width="18" height="7.5" rx="2" fill="#d97706"/><circle cx="5" cy="-5.2" r="1.3" fill="#ffffff"/><circle cx="5" cy="4.8" r="1.3" fill="#ffffff"/><path d="M-6,-5.2 H1 M-6,4.8 H1" stroke="#ffffff" stroke-width="1.4" stroke-linecap="round"/></g>
+<text x="362.8" y="519.0" font-family="Inter, Segoe UI, system-ui, sans-serif" font-size="12.5" font-weight="700" fill="#0f172a">DC-AAA1</text><text x="362.8" y="533.0" font-family="Inter, Segoe UI, system-ui, sans-serif" font-size="10" font-weight="600" fill="#d97706">RADIUS Server (read-only)</text>
+<text x="338.8" y="556.0" font-family="DejaVu Sans Mono, Menlo, Consolas, monospace" font-size="10.2" fill="#334155">10.50.50.52/24</text>
+<text x="338.8" y="570.5" font-family="DejaVu Sans Mono, Menlo, Consolas, monospace" font-size="10.2" fill="#334155">UDP 1812 / 1813</text>
+<rect x="683.8" y="501.0" width="142.0" height="87.0" rx="8" fill="#ffffff" stroke="#fcd34d" stroke-width="1.6" filter="url(#card-shadow)"/>
+<path d="M691.8,501.8 H817.8 Q825.0,501.8 825.0,509.0 V541.0 H684.6 V509.0 Q684.6,501.8 691.8,501.8 Z" fill="#fffbeb"/>
+<line x1="684.8" y1="541.0" x2="824.8" y2="541.0" stroke="#fcd34d" stroke-width="0.9"/>
+<g transform="translate(701.8,521.0)"><rect x="-9" y="-9" width="18" height="7.5" rx="2" fill="#d97706"/><rect x="-9" y="1" width="18" height="7.5" rx="2" fill="#d97706"/><circle cx="5" cy="-5.2" r="1.3" fill="#ffffff"/><circle cx="5" cy="4.8" r="1.3" fill="#ffffff"/><path d="M-6,-5.2 H1 M-6,4.8 H1" stroke="#ffffff" stroke-width="1.4" stroke-linecap="round"/></g>
+<text x="717.8" y="519.0" font-family="Inter, Segoe UI, system-ui, sans-serif" font-size="12.5" font-weight="700" fill="#0f172a">DC-NMS1</text><text x="717.8" y="533.0" font-family="Inter, Segoe UI, system-ui, sans-serif" font-size="10" font-weight="600" fill="#d97706">Management Station</text>
+<text x="693.8" y="556.0" font-family="DejaVu Sans Mono, Menlo, Consolas, monospace" font-size="10.2" fill="#334155">10.50.50.60/24</text>
+<text x="693.8" y="570.5" font-family="DejaVu Sans Mono, Menlo, Consolas, monospace" font-size="10.2" fill="#334155">SSH test client</text>
+</g>
+<g id="edge-labels">
+<rect x="223.6" y="174.2" width="47.9" height="14.5" rx="3" fill="#ffffff" fill-opacity="0.95" stroke="#cbd5e1" stroke-width="0.8"/><text x="247.6" y="184.7" text-anchor="middle" font-family="DejaVu Sans Mono, Menlo, Consolas, monospace" font-size="9.2" fill="#1e293b">e0/0 .1</text>
+<rect x="458.8" y="174.2" width="47.9" height="14.5" rx="3" fill="#ffffff" fill-opacity="0.95" stroke="#cbd5e1" stroke-width="0.8"/><text x="482.8" y="184.7" text-anchor="middle" font-family="DejaVu Sans Mono, Menlo, Consolas, monospace" font-size="9.2" fill="#1e293b">e0/0 .0</text>
+<rect x="324.0" y="150.5" width="82.2" height="18.0" rx="5" fill="#ffffff" fill-opacity="0.96" stroke="#94a3b8" stroke-width="1"/>
+<text x="365.1" y="163.0" text-anchor="middle" font-family="DejaVu Sans Mono, Menlo, Consolas, monospace" font-size="10" font-weight="600" fill="#0f172a">10.0.1.0/31</text>
+<rect x="561.9" y="231.8" width="47.9" height="14.5" rx="3" fill="#ffffff" fill-opacity="0.95" stroke="#cbd5e1" stroke-width="0.8"/><text x="585.8" y="242.3" text-anchor="middle" font-family="DejaVu Sans Mono, Menlo, Consolas, monospace" font-size="9.2" fill="#1e293b">e0/1 .1</text>
+<rect x="440.1" y="483.5" width="53.6" height="14.5" rx="3" fill="#ffffff" fill-opacity="0.95" stroke="#cbd5e1" stroke-width="0.8"/><text x="466.9" y="493.9" text-anchor="middle" font-family="DejaVu Sans Mono, Menlo, Consolas, monospace" font-size="9.2" fill="#1e293b">eth0 .52</text>
+<rect x="678.0" y="483.5" width="53.6" height="14.5" rx="3" fill="#ffffff" fill-opacity="0.95" stroke="#cbd5e1" stroke-width="0.8"/><text x="704.8" y="493.9" text-anchor="middle" font-family="DejaVu Sans Mono, Menlo, Consolas, monospace" font-size="9.2" fill="#1e293b">eth0 .60</text>
+</g>
+<line x1="0" y1="652" x2="902" y2="652" stroke="#e2e8f0" stroke-width="1"/>
+<g id="legend" font-family="Inter, Segoe UI, system-ui, sans-serif" font-size="10.5" fill="#475569">
+<g transform="translate(28.0,674.0)"><circle r="9.5" fill="#2563eb" /><g stroke="#ffffff" stroke-width="1.5" stroke-linecap="round" fill="none"><path d="M-5.5,0 H5.5 M0,-5.5 V5.5"/><path d="M3,-2.5 L5.5,0 L3,2.5 M-3,-2.5 L-5.5,0 L-3,2.5"/><path d="M-2.5,-3 L0,-5.5 L2.5,-3 M-2.5,3 L0,5.5 L2.5,3"/></g></g>
+<text x="42.0" y="677.5">Router (iol-xe)</text>
+<g transform="translate(158.2,674.0)"><rect x="-10" y="-6.5" width="20" height="13" rx="2.5" fill="#475569"/><g fill="#ffffff"><rect x="-7" y="-2" width="3" height="4" rx="0.5"/><rect x="-1.5" y="-2" width="3" height="4" rx="0.5"/><rect x="4" y="-2" width="3" height="4" rx="0.5"/></g></g>
+<text x="172.2" y="677.5">Unmanaged switch</text>
+<g transform="translate(294.3,674.0)"><rect x="-9" y="-9" width="18" height="7.5" rx="2" fill="#d97706"/><rect x="-9" y="1" width="18" height="7.5" rx="2" fill="#d97706"/><circle cx="5" cy="-5.2" r="1.3" fill="#ffffff"/><circle cx="5" cy="4.8" r="1.3" fill="#ffffff"/><path d="M-6,-5.2 H1 M-6,4.8 H1" stroke="#ffffff" stroke-width="1.4" stroke-linecap="round"/></g>
+<text x="308.3" y="677.5">Service (RADIUS)</text>
+<g transform="translate(430.4,674.0)"><rect x="-9" y="-9" width="18" height="7.5" rx="2" fill="#d97706"/><rect x="-9" y="1" width="18" height="7.5" rx="2" fill="#d97706"/><circle cx="5" cy="-5.2" r="1.3" fill="#ffffff"/><circle cx="5" cy="4.8" r="1.3" fill="#ffffff"/><path d="M-6,-5.2 H1 M-6,4.8 H1" stroke="#ffffff" stroke-width="1.4" stroke-linecap="round"/></g>
+<text x="444.4" y="677.5">Service (NMS)</text>
+<line x1="540.8" y1="674.0" x2="560.8" y2="674.0" stroke="#334155" stroke-width="2.0"/>
+<text x="566.8" y="677.5">Routed / L3 link</text>
+<line x1="678.9" y1="674.0" x2="698.9" y2="674.0" stroke="#d97706" stroke-width="1.8"/>
+<text x="704.9" y="677.5">Management / DC link</text>
 </g></svg>
